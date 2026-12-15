@@ -1,4 +1,4 @@
-const CACHE_NAME = "ec-mobile-v13";
+const CACHE_NAME = "ec-mobile-v14";
 const PRECACHE = [
   "./",
   "./index.html",
